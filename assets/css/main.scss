@@ -138,6 +138,15 @@ h3,
 }
 
 
+/* Warm ivory page and header background across all pages. */
+html,
+body,
+.masthead,
+.masthead__inner-wrap,
+.masthead__menu {
+  background-color: #f7f5ef;
+}
+
 /* Force a true circular author avatar. */
 .author__avatar {
   width: 175px !important;
