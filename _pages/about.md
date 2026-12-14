@@ -18,7 +18,7 @@ I am a Software Engineer at Databricks in London, UK, where I work on Lakebase s
 
 **PhD.** I got my PhD from the University of Edinburgh, advised by Prof. [Pramod Bhatotia](https://homepages.inf.ed.ac.uk/pbhatoti/), designing and building dependable distributed data management systems for confidential computing. I interned twice at Microsoft Research (Cambridge, UK and Redmond, WA, USA), and was a Research Assistant and member of the [Institute for Computing Systems Architecture (ICSA)](http://web.inf.ed.ac.uk/icsa) and the [Chair of Distributed and Operating Systems](https://dse.in.tum.de/team/).
 
-**Education.** Before ICSA, I graduated from the School of Electrical and Computer Engineering at [NTUA](https://www.ntua.gr/en/), Greece.
+**Education.** I graduated from the School of Electrical and Computer Engineering at [NTUA](https://www.ntua.gr/en/), Greece.
 
 ## Interests
 

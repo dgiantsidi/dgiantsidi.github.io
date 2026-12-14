@@ -5,7 +5,7 @@ permalink: /publications/
 author_profile: true
 ---
 
-## Publications
+## Conference Publications
 
 <div class="pub">
   <div class="pub__title">Securing Filesystems for Confidential Computing</div>
@@ -103,6 +103,19 @@ author_profile: true
     <div class="pub__venue">ICCP 2021</div>
     <div class="pub__links">
       <a class="pub__link" href="https://acticloud.eu/storage/app/uploads/public/5e3/d60/fec/5e3d60fecd0c1994905595.pdf">Paper</a>
+    </div>
+  </div>
+</div>
+
+## Thesis
+
+<div class="pub">
+  <div class="pub__title">Trustworthy Distributed Data Management Systems</div>
+  <div class="pub__authors"><ins>Dimitra Giantsidi</ins></div>
+  <div class="pub__foot">
+    <div class="pub__venue">Ph.D. thesis, University of Edinburgh, 2024</div>
+    <div class="pub__links">
+      <a class="pub__link" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=lXvm6SMAAAAJ&amp;citation_for_view=lXvm6SMAAAAJ:IjCSPb-OGe4C">Google Scholar</a>
     </div>
   </div>
 </div>
