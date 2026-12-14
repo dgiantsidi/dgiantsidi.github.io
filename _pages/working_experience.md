@@ -117,5 +117,5 @@ author_profile: true
 
 <div class="exp">
   <div class="exp__date">2020 – 2023</div>
-  <div class="exp__body"><div class="exp__title">TUM, Germany</div><div class="exp__desc">Computer systems lab, Cloud-lab, Advanced systems programming</div></div>
+  <div class="exp__body"><div class="exp__title">Technical University of Munich, Germany</div><div class="exp__desc">Cloud computing lab</div></div>
 </div>
