@@ -7,62 +7,115 @@ author_profile: true
 
 {% include base_path %}
 
+## Work Experience
 
-Work Experience
-======
-<strong>Software Engineer - Lakebase Storage Team, Databricks</strong>\\
-    <span style="color:gray">London, UK, *Sept 2026 - present*</span>
-    <br/>Building Lakebase storage.
-    <br/><br/>
+<div class="exp">
+  <div class="exp__date">Aug 2026 – present</div>
+  <div class="exp__body"><div class="exp__title">Software Engineer, Lakebase Storage Team, Databricks</div><div class="exp__desc">London, UK · Building Lakebase storage</div></div>
+</div>
 
-<strong>Researcher - Security and Privacy Group, Azure Research, Microsoft</strong>\\
-    <span style="color:gray">Cambridge, UK, *Oct 2024 - Sept 2026*</span>
-    <br/>Integrity-preserving and reliable filesystems.
-    <br/><br/>
-    
-<strong>Research Intern - Cloud and Infrastructure Security Group, Microsoft Research</strong>\\
-    <span style="color:gray">Redmond, WA, USA, *May 2024 - Aug 2024*</span>
-    <br/>Confidential LLMs execution.
-    <br/><br/>
-    
-<strong>Research Software Engineer - University of Edinburgh</strong>\\
-    <span style="color:gray">Edinburgh, UK, *Jun 2023 - Apr 2024*</span>
-    <br/>Trusted NIC architectures for cloud systems.
-    <br/><br/>
+<div class="exp">
+  <div class="exp__date">Oct 2024 – Aug 2026</div>
+  <div class="exp__body"><div class="exp__title">Researcher, Security and Privacy Group, Azure Research, Microsoft</div><div class="exp__desc">Cambridge, UK · Integrity-preserving and reliable storage systems</div></div>
+</div>
 
-<strong>Research Intern - Confidential Computing Group, Microsoft Research</strong>\\
-    <span style="color:gray">Cambridge, UK, *Sept 2021 - Dec 2021*</span>
-    <br/>Resilient Key-Value stores for privileged attackers.
-    <br/><br/>
+<div class="exp">
+  <div class="exp__date">May – Aug 2024</div>
+  <div class="exp__body"><div class="exp__title">Research Intern, Cloud and Infrastructure Security Group, Microsoft Research</div><div class="exp__desc">Redmond, WA, USA · Confidential LLMs execution</div></div>
+</div>
 
-<strong>Software Engineer - Intracom Telecom</strong>\\
-    <span style="color:gray">Athens, Greece, *Jul 2017 - Jul 2018*</span>
-    <br/>Resource-aware processes scheduler for cloud-hosted datacenters.
-<br/><br/>
+<div class="exp">
+  <div class="exp__date">Jun 2023 – Apr 2024</div>
+  <div class="exp__body"><div class="exp__title">Research Software Engineer, University of Edinburgh</div><div class="exp__desc">Edinburgh, UK · Trusted NIC architectures for cloud systems</div></div>
+</div>
 
+<div class="exp">
+  <div class="exp__date">Sept – Dec 2021</div>
+  <div class="exp__body"><div class="exp__title">Research Intern, Confidential Computing Group, Microsoft Research</div><div class="exp__desc">Cambridge, UK · Resilient Key-Value stores for privileged attackers</div></div>
+</div>
 
-Service and Talks
-======
-<strong>PC</strong>:
-- <strong>2022</strong>:WWW
-- <strong>2023</strong>:EuroSys, SoCC
-- <strong>2024</strong>:SoCC, SysTex, EuroPar
-- <strong>2025</strong>:USENIX FAST, SoCC, Middleware, Systor, SysTex, APSys
-- <strong>2026</strong>:Middleware, SysTex, EuroPar, ACM REP, ACM HotStorage
-- <strong>2027</strong>:USENIX FAST, EuroSys
+<div class="exp">
+  <div class="exp__date">Jul 2017 – Jul 2018</div>
+  <div class="exp__body"><div class="exp__title">Software Engineer, Intracom Telecom</div><div class="exp__desc">Athens, Greece · Resource-aware processes scheduler for cloud-hosted datacenters</div></div>
+</div>
 
- <strong>Student Mentorship Chair</strong> ([<span style="color:black">SOSP'26</span>](https://sigops.org/s/conferences/sosp/2026/organizers.html))
+## Service
 
- <strong>Web chair</strong> ([<span style="color:black">EuroSys'21</span>](https://2021.eurosys.org/))
+<div class="exp">
+  <div class="exp__date">2027</div>
+  <div class="exp__body"><span class="exp__tag">PC</span> USENIX FAST, EuroSys</div>
+</div>
 
-Talks: <strong>ASPLOS'25</strong>, <strong>HPDC'23</strong>, <strong>DSN'22</strong>, <strong>Third Annual SGX Community Day 2022</strong> ([<span style="color:black">Agenta and Talks</span>](https://community.intel.com/t5/Blogs/Tech-Innovation/Data-Center/Third-SGX-Community-Day/post/1393177#.YquzBaYuyqI.linkedin)), <strong>USENIX ATC'21</strong> (virtual)
-<br/><br/>
+<div class="exp">
+  <div class="exp__date">2026</div>
+  <div class="exp__body"><span class="exp__tag">PC</span> Middleware, SysTex, EuroPar, ACM REP, ACM HotStorage</div>
+</div>
 
-Teaching Experience
-======
-<strong>University of Edinburgh, UK</strong>\\
-    <span style="color:gray">Operating systems, Extreme computing courses, *2019 - 2023*</span>
+<div class="exp">
+  <div class="exp__date">2025</div>
+  <div class="exp__body"><span class="exp__tag">PC</span> USENIX FAST, SoCC, Middleware, Systor, SysTex, APSys</div>
+</div>
 
-<strong>TUM, Germany</strong>\\
-    <span style="color:gray">Computer systems lab, Cloud-lab, Advanced systems programming, *2020 - 2023*</span>
-<br/><br/>
+<div class="exp">
+  <div class="exp__date">2024</div>
+  <div class="exp__body"><span class="exp__tag">PC</span> SoCC, SysTex, EuroPar</div>
+</div>
+
+<div class="exp">
+  <div class="exp__date">2023</div>
+  <div class="exp__body"><span class="exp__tag">PC</span> EuroSys, SoCC</div>
+</div>
+
+<div class="exp">
+  <div class="exp__date">2022</div>
+  <div class="exp__body"><span class="exp__tag">PC</span> WWW</div>
+</div>
+
+<div class="exp">
+  <div class="exp__date">2026</div>
+  <div class="exp__body"><span class="exp__tag">Student Mentorship Chair</span> <a href="https://sigops.org/s/conferences/sosp/2026/organizers.html">SOSP'26</a></div>
+</div>
+
+<div class="exp">
+  <div class="exp__date">2021</div>
+  <div class="exp__body"><span class="exp__tag">Web Chair</span> <a href="https://2021.eurosys.org/">EuroSys'21</a></div>
+</div>
+
+## Talks
+
+<div class="exp">
+  <div class="exp__date">2025</div>
+  <div class="exp__body">ASPLOS'25</div>
+</div>
+
+<div class="exp">
+  <div class="exp__date">2023</div>
+  <div class="exp__body">HPDC'23</div>
+</div>
+
+<div class="exp">
+  <div class="exp__date">2022</div>
+  <div class="exp__body">DSN'22</div>
+</div>
+
+<div class="exp">
+  <div class="exp__date">2022</div>
+  <div class="exp__body">Third Annual SGX Community Day (<a href="https://community.intel.com/t5/Blogs/Tech-Innovation/Data-Center/Third-SGX-Community-Day/post/1393177#.YquzBaYuyqI.linkedin">agenda and talks</a>)</div>
+</div>
+
+<div class="exp">
+  <div class="exp__date">2021</div>
+  <div class="exp__body">USENIX ATC'21 (virtual)</div>
+</div>
+
+## Teaching
+
+<div class="exp">
+  <div class="exp__date">2019 – 2023</div>
+  <div class="exp__body"><div class="exp__title">University of Edinburgh, UK</div><div class="exp__desc">Operating systems, Extreme computing courses</div></div>
+</div>
+
+<div class="exp">
+  <div class="exp__date">2020 – 2023</div>
+  <div class="exp__body"><div class="exp__title">TUM, Germany</div><div class="exp__desc">Computer systems lab, Cloud-lab, Advanced systems programming</div></div>
+</div>
