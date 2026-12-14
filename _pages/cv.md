@@ -9,5 +9,5 @@ redirect_from:
 
 {% include base_path %}
 
-[<span style="color:black">Resume</span>](./dGiantsidi_cv.pdf)
+[Download my CV (PDF)](/dGiantsidi_cv.pdf)
 

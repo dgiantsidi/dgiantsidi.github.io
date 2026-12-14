@@ -39,3 +39,77 @@
 @import "vendor/font-awesome/brands";
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
+/* ==========================================================================
+   Custom page styling (compact)
+   ========================================================================== */
+
+.page__content { font-size: 0.92em; line-height: 1.5; }
+.page__content p { margin-bottom: 0.7em; }
+
+/* Content links: neutral colour, underline on hover */
+.page__content a:not(.btn):not(.pub__link) {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: rgba(0, 0, 0, 0.3);
+  text-underline-offset: 2px;
+
+  &:hover { text-decoration-color: currentColor; }
+}
+
+.page__content h2 {
+  margin: 1.1em 0 0.5em;
+  padding-bottom: 0.15em;
+  font-size: 1.2em;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.tagline {
+  margin: 0 0 0.8em;
+  padding-left: 0.8em;
+  font-style: italic;
+  border-left: 3px solid #5f666b;
+  color: #444;
+}
+
+/* Publications */
+.pub { margin: 0 0 0.75em; line-height: 1.35; }
+.pub__title   { font-weight: 700; }
+.pub__authors { font-size: 0.88em; color: #444; }
+.pub__foot    { display: flex; flex-wrap: wrap; align-items: center; gap: 0.2em 0.6em; margin-top: 0.1em; }
+.pub__venue   { font-size: 0.88em; font-weight: 600; color: #5f666b; }
+.pub__links   { display: flex; flex-wrap: wrap; gap: 0.25em; }
+.pub__link {
+  display: inline-block;
+  padding: 0 0.55em;
+  font-size: 0.8em;
+  line-height: 1.7;
+  color: #333;
+  border: 1px solid #cfd2d4;
+  border-radius: 999px;
+  text-decoration: none;
+
+  &:hover { background: #f2f3f3; border-color: #5f666b; }
+
+  &:focus-visible {
+    outline: 2px solid #333;
+    outline-offset: 2px;
+  }
+}
+.pub__link--award { color: #b3261e; border-color: #e6b8b4; }
+
+/* Experience / service / talks / teaching: dates left, details right (compact) */
+.exp {
+  display: grid;
+  grid-template-columns: 9.5em 1fr;
+  gap: 0 1em;
+  margin: 0 0 0.45em;
+  line-height: 1.35;
+}
+.exp__date  { font-size: 0.88em; font-weight: 600; color: #5f666b; white-space: nowrap; }
+.exp__title { font-weight: 700; }
+.exp__desc  { font-size: 0.88em; color: #444; }
+.exp__tag   { font-weight: 700; }
+
+@media (max-width: 600px) {
+  .exp { grid-template-columns: 1fr; }
+}
