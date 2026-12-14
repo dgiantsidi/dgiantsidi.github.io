@@ -12,9 +12,14 @@ redirect_from:
 
 Work Experience
 ======
+<strong>Software Engineer - Lakebase Storage Team, Databricks</strong>\\
+    <span style="color:gray">London, UK, *Sept 2026 - present*</span>
+    <br/>Building Lakebase storage.
+    <br/><br/>
+
 <strong>Researcher - Security and Privacy Group, Azure Research, Microsoft</strong>\\
-    <span style="color:gray">Cambridge, UK, *Oct 2024 - present*</span>
-    <br/>Integrity-preserving and reliable storage systems.
+    <span style="color:gray">Cambridge, UK, *Oct 2024 - Sept 2026*</span>
+    <br/>Integrity-preserving and reliable filesystems.
     <br/><br/>
     
 <strong>Research Intern - Cloud and Infrastructure Security Group, Microsoft Research</strong>\\
