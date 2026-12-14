@@ -156,3 +156,21 @@ h3,
     min-height: 480px;
   }
 }
+
+/* Force a true circular author avatar. */
+.author__avatar {
+  width: 175px !important;
+  height: 175px !important;
+  overflow: hidden;
+  border-radius: 50%;
+}
+
+.author__avatar img {
+  width: 175px !important;
+  height: 175px !important;
+  max-width: 175px !important;
+  max-height: 175px !important;
+  object-fit: cover !important;
+  border-radius: 50% !important;
+  aspect-ratio: 1 / 1;
+}
