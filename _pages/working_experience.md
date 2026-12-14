@@ -3,8 +3,6 @@ layout: archive
 title: ""
 permalink: /working_experience/
 author_profile: true
-redirect_from:
-- /resume
 ---
 
 {% include base_path %}
